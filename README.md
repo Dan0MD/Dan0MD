@@ -295,10 +295,10 @@ Years later, I accidentally damaged a capacitor near the CPU socket. After spend
   <blockquote>
     📊 <strong>Operational Fleet Summary (🟢 Active Nodes / ⚪ Total Installed)</strong>
     <ul>
-      <li><strong>Total Cores/Threads:</strong> <code>🟢22C/30T (⚪62C/82T)</code></li>
-      <li><strong>Total Compute Memory:</strong> <code>🟢92 GB RAM (⚪189GB)</code></li>
+      <li><strong>Total Cores/Threads:</strong> <code>🟢28C/36T (⚪68C/88T)</code></li>
+      <li><strong>Total Compute Memory:</strong> <code>🟢92 GB RAM (⚪197GB)</code></li>
       <li><strong>Total Storage Pool:</strong> <code>🟢5.50 TB (⚪6.70TB)</code> (6858 GB across SSD, HDD, NVMe, Flash, and SD media)</li>
-      <li><strong>Node Count:</strong> 9 Online Nodes (4x Clusters, 2x Hybrid Workstations, 2x Remote Clients, 1x Edge Gateway)</li>
+      <li><strong>Node Count:</strong> 11 Online Nodes (5x Clusters, 3x Hybrid Workstations, 2x Remote Clients, 1x Edge Gateway)</li>
     </ul>
   </blockquote>
   
@@ -308,13 +308,14 @@ Years later, I accidentally damaged a capacitor near the CPU socket. After spend
 - 🟢 Lenovo ThinkCentre M625q-02 + AMD E2-9000e 2C/2T + 4GB RAM + 32GB SSD
 - 🟢 Lenovo ThinkCentre M625q-03 + AMD E2-9000e 2C/2T + 4GB RAM + 32GB SSD
 - 🟢 Lenovo ThinkCentre M625q-04 + AMD E2-9000e 2C/2T + 4GB RAM + 32GB SSD
+- 🟢 Lenovo ThinkCentre M700-01 + Core i5-6500T 4C/4T + HD 530 + 8GB RAM + 256GB SSD
 - 🟢 ASRock D1800M + Celeron J1800 2C/2T + 8GB RAM + 128GB SSD
 - 🟢 Gigabyte GA-H61M-DS2 + Core i5-3470 4C/4T + GT 1030 2GB + 16GB RAM + 240GB SSD
 - 🟢 Gigabyte GA-Z77X-D3H + Core i7-3770 4C/8T + GTX 1070 Ti 8GB + 32GB RAM + 2x240GB SSD + 1TB NVMe + 3x1TB 2.5" HDD
+- 🟢 HP ProDesk 400 G5 + Core i5-8500 6C/6T + UHD 630 + 8GB RAM + 240GB SSD
 - 🟢 Dell Latitude 12 7275 + Core m7-6Y75 2C/4T + HD 515 + 8GB RAM + 128GB SSD + 64GB SD card
 - 🟢 Lenovo Ideapad 110-15isk + Pentium 4405U 2C/4T + Radeon R5 M330 + 12GB RAM + 120GB SSD + 240GB SSD
 - 🔵 M2N68-LA + Athlon 64 X2 4000+ 2C/2T + GeForce 6150SE + 2GB RAM + 80GB HDD *(Retro Machine)*
-- ⚪ Lenovo ThinkCentre M700-01 + Core i5-6500T 4C/4T + HD 530 + 8GB RAM + 256GB SSD *(to be deployed)*
 - ⚪ Lenovo ThinkCentre M700-02 + Core i5-6500T 4C/4T + HD 530 + 8GB RAM + 256GB SSD *(to be deployed)*
 - ⚪ ECS EliteGroup H61H2-MV + Core i3-2120 2C/4T + GT 710 2GB + 8GB RAM + 120GB SSD *(to be deployed)*
 - ⚪ Dell Optiplex 780 SFF + Duo E7500 2C/2T + GT 710 2GB + 7GB RAM + 120GB SSD *(to be deployed)*
